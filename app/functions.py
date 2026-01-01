@@ -649,6 +649,6 @@ def record_payment(user: User, amount: decimal.Decimal):
     for interested_user in interested_users:
         send_push_to_user(interested_user, Notification(
             title=f'{user.first_name} marked cycles as paid!',
-            body=f'They marked cycles for {amount} lv. as paid!',
+            body=f'They marked cycles for {amount} € as paid!',
             icon='paid-cycles-icon.png'
         ))

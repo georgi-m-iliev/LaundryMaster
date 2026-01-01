@@ -54,7 +54,7 @@
                                     <td>{{ record.id }}</td>
                                     <td>{{ record.timestamp.strftime('%Y-%m-%d %H:%M:%S') }}</td>
                                     <td>{{ record.user.username }}</td>
-                                    <td>{{ record.amount }} lv.</td>
+                                    <td>{{ record.amount }} €</td>
                                     <td>
                                         {% if record.propagated %}
                                             <i class="fa fa-check text-success fw-bold"></i>
@@ -103,7 +103,7 @@
 
                 for (let i = 0; i < roommatesCount; i++) {
                     const td = document.createElement('td');
-                    td.textContent = `${splitAmount.toFixed(2)}     lv.`;
+                    td.textContent = `${splitAmount.toFixed(2)}     €`;
                     row.appendChild(td);
                 }
             });
@@ -127,7 +127,7 @@
             const theadRow = table.querySelector('thead').querySelector('tr');
             for (let i = 1; i < roommatesCount; i++) {
                 theadRow.querySelector(`th:nth-child(${5 + i})`).innerHTML +=
-                    `<span class="text-success"> Total (${sums[i - 1].toFixed(2)}) lv.</span>`;
+                    `<span class="text-success"> Total (${sums[i - 1].toFixed(2)}) €</span>`;
             }
         }
 

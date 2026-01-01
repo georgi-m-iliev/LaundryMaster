@@ -208,7 +208,7 @@ class SplitRequestNotification(NotificationActions):
             title=f"You have a new split request!",
             body=f"{initiator.first_name} wants to split a washing cycle with you.\n"
                  f"Data: {cycle.end_timestamp.strftime('%d/%m/%Y %H:%M')}\n"
-                 f"Amount: {cycle.cost} lv.",
+                 f"Amount: {cycle.cost} €",
             icon="split-icon.png",
             url=f'/usage/split/{cycle.id}',
             actions=[

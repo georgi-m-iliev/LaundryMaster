@@ -15,7 +15,7 @@
                             <div class="col me-2">
                                 <div class="text-uppercase text-danger fw-bold text-xs mb-1">
                                     <span>Unpaid Cycles For All Users</span></div>
-                                <div class="text-dark fw-bold h5 mb-0"><span>{{ unpaid_cycles_cost }} lv.</span></div>
+                                <div class="text-dark fw-bold h5 mb-0"><span>{{ unpaid_cycles_cost }} €</span></div>
                             </div>
                             <div class="col-auto"><i class="fas fa-hand-holding-usd fa-2x text-gray-300"></i></div>
                         </div>
@@ -295,7 +295,7 @@
                             {{ update_wm_form.csrf_token }}
                             <div class="mb-3">
                                 <label class="form-label" for="costperkwh">
-                                    <strong>Cost of kWh in Leva</strong>
+                                    <strong>Cost of kWh in €</strong>
                                 </label>
                                 {{ update_wm_form.costperkwh(class="form-control") }}
                                 <div class="form-text">
